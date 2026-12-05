@@ -71,7 +71,7 @@ TEXT = {
             ]),
         ],
         dl_h="Download",
-        dl=["(LAN-Switcher.exe, Windows 10 or newer)", "(zip with the app, Apple silicon)", "(tar.gz)"],
+        dl=["(LAN-Switcher.exe, Windows 10 or newer)", "(dmg: drag the app to Applications, Apple silicon)", "(tar.gz)"],
         dl_more='All versions, what\'s new and the checksums are on <a href="{dl}">GitHub</a>. After that, LAN Switcher keeps itself up to date: the app reports a new version and installs it in one click.',
         priv_h="Privacy",
         priv='LAN Switcher only connects to the internet to check for updates, and you can turn that off. Your profiles stay on your own computer and the scanner only looks at your local network. Read the full <a href="{p}">privacy policy</a>.',
@@ -136,7 +136,7 @@ TEXT = {
             ]),
         ],
         dl_h="Downloaden",
-        dl=["(LAN-Switcher.exe, Windows 10 of nieuwer)", "(zip met de app, Apple-chip)", "(tar.gz)"],
+        dl=["(LAN-Switcher.exe, Windows 10 of nieuwer)", "(dmg: sleep de app naar Programma's, Apple-chip)", "(tar.gz)"],
         dl_more='Alle versies, wat er nieuw is en de controlesommen staan op <a href="{dl}">GitHub</a>. Daarna houdt LAN Switcher zichzelf bij: de app meldt een nieuwe versie en installeert ze met één klik.',
         priv_h="Privacy",
         priv='LAN Switcher maakt alleen verbinding met internet om te kijken of er een update is, en dat kun je uitzetten. Je profielen blijven op je eigen computer en de scanner kijkt alleen naar je lokale netwerk. Lees het volledige <a href="{p}">privacybeleid</a>.',
@@ -200,7 +200,7 @@ TEXT = {
             ]),
         ],
         dl_h="Télécharger",
-        dl=["(LAN-Switcher.exe, Windows 10 ou plus récent)", "(zip avec l'app, puce Apple)", "(tar.gz)"],
+        dl=["(LAN-Switcher.exe, Windows 10 ou plus récent)", "(dmg : glissez l'app dans Applications, puce Apple)", "(tar.gz)"],
         dl_more='Toutes les versions, les nouveautés et les sommes de contrôle sont sur <a href="{dl}">GitHub</a>. Ensuite, LAN Switcher se met à jour tout seul : l\'app signale une nouvelle version et l\'installe en un clic.',
         priv_h="Confidentialité",
         priv='LAN Switcher ne se connecte à Internet que pour vérifier les mises à jour, et vous pouvez le désactiver. Vos profils restent sur votre ordinateur et le scanner n\'examine que votre réseau local. Lisez la <a href="{p}">politique de confidentialité</a> complète.',
@@ -264,7 +264,7 @@ TEXT = {
             ]),
         ],
         dl_h="Herunterladen",
-        dl=["(LAN-Switcher.exe, Windows 10 oder neuer)", "(ZIP mit der App, Apple-Chip)", "(tar.gz)"],
+        dl=["(LAN-Switcher.exe, Windows 10 oder neuer)", "(DMG: App in den Ordner „Programme“ ziehen, Apple-Chip)", "(tar.gz)"],
         dl_more='Alle Versionen, die Neuerungen und die Prüfsummen finden Sie auf <a href="{dl}">GitHub</a>. Danach hält sich LAN Switcher selbst aktuell: Die App meldet eine neue Version und installiert sie mit einem Klick.',
         priv_h="Datenschutz",
         priv='LAN Switcher verbindet sich nur mit dem Internet, um nach Updates zu suchen, und das können Sie abschalten. Ihre Profile bleiben auf Ihrem Computer, und der Scanner betrachtet nur Ihr lokales Netzwerk. Lesen Sie die vollständige <a href="{p}">Datenschutzerklärung</a>.',
@@ -328,7 +328,7 @@ TEXT = {
             ]),
         ],
         dl_h="Descargar",
-        dl=["(LAN-Switcher.exe, Windows 10 o posterior)", "(zip con la app, chip de Apple)", "(tar.gz)"],
+        dl=["(LAN-Switcher.exe, Windows 10 o posterior)", "(dmg: arrastra la app a Aplicaciones, chip de Apple)", "(tar.gz)"],
         dl_more='Todas las versiones, las novedades y las sumas de comprobación están en <a href="{dl}">GitHub</a>. Después, LAN Switcher se mantiene al día solo: la app avisa de una nueva versión y la instala con un clic.',
         priv_h="Privacidad",
         priv='LAN Switcher solo se conecta a internet para buscar actualizaciones, y puedes desactivarlo. Tus perfiles se quedan en tu ordenador y el escáner solo mira tu red local. Lee la <a href="{p}">política de privacidad</a> completa.',
@@ -406,7 +406,7 @@ def index(lang: str) -> str:
         out += f'\n<div class="card">\n<h2>{ico(icon)}{h}</h2>\n<ul>\n'
         out += "".join(f"<li>{i}</li>\n" for i in items)
         out += "</ul>\n</div>\n"
-    files = ["LAN-Switcher.exe", "LAN-Switcher-mac.zip", "LAN-Switcher-linux.tar.gz"]
+    files = ["LAN-Switcher.exe", "LAN-Switcher-mac.dmg", "LAN-Switcher-linux.tar.gz"]
     out += f'\n<h2>{t["dl_h"]}</h2>\n<ul>\n'
     for name, f, d in zip(("Windows", "Mac", "Linux"), files, t["dl"]):
         out += f'<li><a href="{DL}/download/{f}">{name}</a> {d}</li>\n'
