@@ -13,9 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 LANGS = ["en", "nl", "fr", "de", "es"]
 NAMES = {"en": "English", "nl": "Nederlands", "fr": "Français", "de": "Deutsch", "es": "Español"}
-DL = "https://github.com/fixwell-eu/lan-manager/releases/latest"
+DL = "https://github.com/fixwell-eu/lan-switcher/releases/latest"
 MAIL = "fixwell.eu@gmail.com"
-SITE = "https://fixwell-eu.github.io/lan-manager/"
+SITE = "https://fixwell-eu.github.io/lan-switcher/"
 
 ICO = {
     "win": '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>',
@@ -37,11 +37,11 @@ def ico(name: str) -> str:
 
 TEXT = {
     "en": dict(
-        title="LAN Manager – switch network profiles in one click",
-        desc="LAN Manager switches network settings in one click (static IP or DHCP, DNS), picks the right profile automatically and scans your network. For Windows, Mac and Linux.",
+        title="LAN Switcher – switch network profiles in one click",
+        desc="LAN Switcher switches network settings in one click (static IP or DHCP, DNS), picks the right profile automatically and scans your network. For Windows, Mac and Linux.",
         tagline="Switch network profiles in one click.",
-        intro="DHCP at home, a static IP address at the office, a separate subnet at a customer's to set up a printer or router: LAN Manager saves every situation as a profile, and you switch in one click, or let the app choose.",
-        alt="The profiles screen of LAN Manager",
+        intro="DHCP at home, a static IP address at the office, a separate subnet at a customer's to set up a printer or router: LAN Switcher saves every situation as a profile, and you switch in one click, or let the app choose.",
+        alt="The profiles screen of LAN Switcher",
         cards=[
             ("profiles", "Profiles", [
                 "One profile changes several network adapters at once: per adapter automatic (DHCP) or a static IP address, mask and gateway",
@@ -71,10 +71,10 @@ TEXT = {
             ]),
         ],
         dl_h="Download",
-        dl=["(LAN-Manager.exe, Windows 10 or newer)", "(zip with the app, Apple silicon)", "(tar.gz)"],
-        dl_more='All versions, what\'s new and the checksums are on <a href="{dl}">GitHub</a>. After that, LAN Manager keeps itself up to date: the app reports a new version and installs it in one click.',
+        dl=["(LAN-Switcher.exe, Windows 10 or newer)", "(zip with the app, Apple silicon)", "(tar.gz)"],
+        dl_more='All versions, what\'s new and the checksums are on <a href="{dl}">GitHub</a>. After that, LAN Switcher keeps itself up to date: the app reports a new version and installs it in one click.',
         priv_h="Privacy",
-        priv='LAN Manager only connects to the internet to check for updates, and you can turn that off. Your profiles stay on your own computer and the scanner only looks at your local network. Read the full <a href="{p}">privacy policy</a>.',
+        priv='LAN Switcher only connects to the internet to check for updates, and you can turn that off. Your profiles stay on your own computer and the scanner only looks at your local network. Read the full <a href="{p}">privacy policy</a>.',
         contact_h="Contact",
         contact='Questions or problems? Mail <a href="mailto:{m}">{m}</a>.',
         priv_link="Privacy policy",
@@ -82,7 +82,7 @@ TEXT = {
         # privacybeleid
         p_title="Privacy policy",
         p_updated="Last updated: 5 December 2026",
-        p_intro="This privacy policy applies to the desktop app <b>LAN Manager</b> (Windows, Mac, Linux), published by Jelle Coremans (trading as Fixwell), Aannemersstraat 166, 9040 Ghent, Belgium (company/VAT number: BE0636677514). In short: <b>LAN Manager sends nothing to us. The app only connects to the internet to check for updates, and you can turn that off.</b>",
+        p_intro="This privacy policy applies to the desktop app <b>LAN Switcher</b> (Windows, Mac, Linux), published by Jelle Coremans (trading as Fixwell), Aannemersstraat 166, 9040 Ghent, Belgium (company/VAT number: BE0636677514). In short: <b>LAN Switcher sends nothing to us. The app only connects to the internet to check for updates, and you can turn that off.</b>",
         p_data_h="What data does the app use?",
         p_data=[
             "<b>Your profiles and settings</b> (names, IP addresses, DNS servers, conditions for choosing automatically) are stored only on your own computer.",
@@ -102,11 +102,11 @@ TEXT = {
         settings="Settings", autoupd="Check for updates automatically",
     ),
     "nl": dict(
-        title="LAN Manager – netwerkprofielen wisselen met één klik",
-        desc="LAN Manager wisselt met één klik tussen netwerkinstellingen (vast IP of DHCP, DNS), kiest automatisch het juiste profiel en scant je netwerk. Voor Windows, Mac en Linux.",
+        title="LAN Switcher – netwerkprofielen wisselen met één klik",
+        desc="LAN Switcher wisselt met één klik tussen netwerkinstellingen (vast IP of DHCP, DNS), kiest automatisch het juiste profiel en scant je netwerk. Voor Windows, Mac en Linux.",
         tagline="Netwerkprofielen wisselen met één klik.",
-        intro="Thuis DHCP, op kantoor een vast IP-adres, bij een klant een apart subnet om een printer of router in te stellen: met LAN Manager bewaar je elke situatie als profiel en schakel je in één klik, of laat je de app zelf kiezen.",
-        alt="Het profielenscherm van LAN Manager",
+        intro="Thuis DHCP, op kantoor een vast IP-adres, bij een klant een apart subnet om een printer of router in te stellen: met LAN Switcher bewaar je elke situatie als profiel en schakel je in één klik, of laat je de app zelf kiezen.",
+        alt="Het profielenscherm van LAN Switcher",
         cards=[
             ("profiles", "Profielen", [
                 "Eén profiel wisselt meerdere netwerkkaarten tegelijk: per kaart automatisch (DHCP) of een vast IP-adres, masker en gateway",
@@ -136,17 +136,17 @@ TEXT = {
             ]),
         ],
         dl_h="Downloaden",
-        dl=["(LAN-Manager.exe, Windows 10 of nieuwer)", "(zip met de app, Apple-chip)", "(tar.gz)"],
-        dl_more='Alle versies, wat er nieuw is en de controlesommen staan op <a href="{dl}">GitHub</a>. Daarna houdt LAN Manager zichzelf bij: de app meldt een nieuwe versie en installeert ze met één klik.',
+        dl=["(LAN-Switcher.exe, Windows 10 of nieuwer)", "(zip met de app, Apple-chip)", "(tar.gz)"],
+        dl_more='Alle versies, wat er nieuw is en de controlesommen staan op <a href="{dl}">GitHub</a>. Daarna houdt LAN Switcher zichzelf bij: de app meldt een nieuwe versie en installeert ze met één klik.',
         priv_h="Privacy",
-        priv='LAN Manager maakt alleen verbinding met internet om te kijken of er een update is, en dat kun je uitzetten. Je profielen blijven op je eigen computer en de scanner kijkt alleen naar je lokale netwerk. Lees het volledige <a href="{p}">privacybeleid</a>.',
+        priv='LAN Switcher maakt alleen verbinding met internet om te kijken of er een update is, en dat kun je uitzetten. Je profielen blijven op je eigen computer en de scanner kijkt alleen naar je lokale netwerk. Lees het volledige <a href="{p}">privacybeleid</a>.',
         contact_h="Contact",
         contact='Vragen of problemen? Mail naar <a href="mailto:{m}">{m}</a>.',
         priv_link="Privacybeleid",
         lang_label="Taal",
         p_title="Privacybeleid",
         p_updated="Laatst bijgewerkt: 5 december 2026",
-        p_intro="Dit privacybeleid geldt voor de desktop-app <b>LAN Manager</b> (Windows, Mac, Linux), uitgegeven door Jelle Coremans (handelsnaam Fixwell), Aannemersstraat 166, 9040 Gent, België (KBO/btw: BE0636677514). Kort samengevat: <b>LAN Manager stuurt niets naar ons. De app maakt alleen verbinding met internet om te kijken of er een update is, en dat kun je uitzetten.</b>",
+        p_intro="Dit privacybeleid geldt voor de desktop-app <b>LAN Switcher</b> (Windows, Mac, Linux), uitgegeven door Jelle Coremans (handelsnaam Fixwell), Aannemersstraat 166, 9040 Gent, België (KBO/btw: BE0636677514). Kort samengevat: <b>LAN Switcher stuurt niets naar ons. De app maakt alleen verbinding met internet om te kijken of er een update is, en dat kun je uitzetten.</b>",
         p_data_h="Welke gegevens gebruikt de app?",
         p_data=[
             "<b>Je profielen en instellingen</b> (namen, IP-adressen, DNS-servers, voorwaarden voor automatisch kiezen) worden alleen op je eigen computer bewaard.",
@@ -166,11 +166,11 @@ TEXT = {
         settings="Instellingen", autoupd="Automatisch op updates controleren",
     ),
     "fr": dict(
-        title="LAN Manager – changer de profil réseau en un clic",
-        desc="LAN Manager change les réglages réseau en un clic (IP fixe ou DHCP, DNS), choisit automatiquement le bon profil et analyse votre réseau. Pour Windows, Mac et Linux.",
+        title="LAN Switcher – changer de profil réseau en un clic",
+        desc="LAN Switcher change les réglages réseau en un clic (IP fixe ou DHCP, DNS), choisit automatiquement le bon profil et analyse votre réseau. Pour Windows, Mac et Linux.",
         tagline="Changer de profil réseau en un clic.",
-        intro="DHCP à la maison, une adresse IP fixe au bureau, un sous-réseau séparé chez un client pour configurer une imprimante ou un routeur : LAN Manager enregistre chaque situation comme profil, et vous changez en un clic, ou vous laissez l'app choisir.",
-        alt="L'écran des profils de LAN Manager",
+        intro="DHCP à la maison, une adresse IP fixe au bureau, un sous-réseau séparé chez un client pour configurer une imprimante ou un routeur : LAN Switcher enregistre chaque situation comme profil, et vous changez en un clic, ou vous laissez l'app choisir.",
+        alt="L'écran des profils de LAN Switcher",
         cards=[
             ("profiles", "Profils", [
                 "Un profil modifie plusieurs cartes réseau à la fois : par carte, automatique (DHCP) ou une adresse IP fixe, un masque et une passerelle",
@@ -200,17 +200,17 @@ TEXT = {
             ]),
         ],
         dl_h="Télécharger",
-        dl=["(LAN-Manager.exe, Windows 10 ou plus récent)", "(zip avec l'app, puce Apple)", "(tar.gz)"],
-        dl_more='Toutes les versions, les nouveautés et les sommes de contrôle sont sur <a href="{dl}">GitHub</a>. Ensuite, LAN Manager se met à jour tout seul : l\'app signale une nouvelle version et l\'installe en un clic.',
+        dl=["(LAN-Switcher.exe, Windows 10 ou plus récent)", "(zip avec l'app, puce Apple)", "(tar.gz)"],
+        dl_more='Toutes les versions, les nouveautés et les sommes de contrôle sont sur <a href="{dl}">GitHub</a>. Ensuite, LAN Switcher se met à jour tout seul : l\'app signale une nouvelle version et l\'installe en un clic.',
         priv_h="Confidentialité",
-        priv='LAN Manager ne se connecte à Internet que pour vérifier les mises à jour, et vous pouvez le désactiver. Vos profils restent sur votre ordinateur et le scanner n\'examine que votre réseau local. Lisez la <a href="{p}">politique de confidentialité</a> complète.',
+        priv='LAN Switcher ne se connecte à Internet que pour vérifier les mises à jour, et vous pouvez le désactiver. Vos profils restent sur votre ordinateur et le scanner n\'examine que votre réseau local. Lisez la <a href="{p}">politique de confidentialité</a> complète.',
         contact_h="Contact",
         contact='Des questions ou des problèmes ? Écrivez à <a href="mailto:{m}">{m}</a>.',
         priv_link="Politique de confidentialité",
         lang_label="Langue",
         p_title="Politique de confidentialité",
         p_updated="Dernière mise à jour : 5 décembre 2026",
-        p_intro="Cette politique de confidentialité s'applique à l'application de bureau <b>LAN Manager</b> (Windows, Mac, Linux), éditée par Jelle Coremans (nom commercial Fixwell), Aannemersstraat 166, 9040 Gand, Belgique (BCE/TVA : BE0636677514). En bref : <b>LAN Manager ne nous envoie rien. L'app ne se connecte à Internet que pour vérifier les mises à jour, et vous pouvez le désactiver.</b>",
+        p_intro="Cette politique de confidentialité s'applique à l'application de bureau <b>LAN Switcher</b> (Windows, Mac, Linux), éditée par Jelle Coremans (nom commercial Fixwell), Aannemersstraat 166, 9040 Gand, Belgique (BCE/TVA : BE0636677514). En bref : <b>LAN Switcher ne nous envoie rien. L'app ne se connecte à Internet que pour vérifier les mises à jour, et vous pouvez le désactiver.</b>",
         p_data_h="Quelles données l'app utilise-t-elle ?",
         p_data=[
             "<b>Vos profils et réglages</b> (noms, adresses IP, serveurs DNS, conditions du choix automatique) sont enregistrés uniquement sur votre ordinateur.",
@@ -230,11 +230,11 @@ TEXT = {
         settings="Réglages", autoupd="Rechercher les mises à jour automatiquement",
     ),
     "de": dict(
-        title="LAN Manager – Netzwerkprofile mit einem Klick wechseln",
-        desc="LAN Manager wechselt Netzwerkeinstellungen mit einem Klick (feste IP oder DHCP, DNS), wählt automatisch das passende Profil und scannt Ihr Netzwerk. Für Windows, Mac und Linux.",
+        title="LAN Switcher – Netzwerkprofile mit einem Klick wechseln",
+        desc="LAN Switcher wechselt Netzwerkeinstellungen mit einem Klick (feste IP oder DHCP, DNS), wählt automatisch das passende Profil und scannt Ihr Netzwerk. Für Windows, Mac und Linux.",
         tagline="Netzwerkprofile mit einem Klick wechseln.",
-        intro="Zu Hause DHCP, im Büro eine feste IP-Adresse, beim Kunden ein eigenes Subnetz, um einen Drucker oder Router einzurichten: LAN Manager speichert jede Situation als Profil, und Sie wechseln mit einem Klick, oder lassen die App selbst wählen.",
-        alt="Die Profilansicht von LAN Manager",
+        intro="Zu Hause DHCP, im Büro eine feste IP-Adresse, beim Kunden ein eigenes Subnetz, um einen Drucker oder Router einzurichten: LAN Switcher speichert jede Situation als Profil, und Sie wechseln mit einem Klick, oder lassen die App selbst wählen.",
+        alt="Die Profilansicht von LAN Switcher",
         cards=[
             ("profiles", "Profile", [
                 "Ein Profil ändert mehrere Netzwerkadapter gleichzeitig: pro Adapter automatisch (DHCP) oder feste IP-Adresse, Maske und Gateway",
@@ -264,17 +264,17 @@ TEXT = {
             ]),
         ],
         dl_h="Herunterladen",
-        dl=["(LAN-Manager.exe, Windows 10 oder neuer)", "(ZIP mit der App, Apple-Chip)", "(tar.gz)"],
-        dl_more='Alle Versionen, die Neuerungen und die Prüfsummen finden Sie auf <a href="{dl}">GitHub</a>. Danach hält sich LAN Manager selbst aktuell: Die App meldet eine neue Version und installiert sie mit einem Klick.',
+        dl=["(LAN-Switcher.exe, Windows 10 oder neuer)", "(ZIP mit der App, Apple-Chip)", "(tar.gz)"],
+        dl_more='Alle Versionen, die Neuerungen und die Prüfsummen finden Sie auf <a href="{dl}">GitHub</a>. Danach hält sich LAN Switcher selbst aktuell: Die App meldet eine neue Version und installiert sie mit einem Klick.',
         priv_h="Datenschutz",
-        priv='LAN Manager verbindet sich nur mit dem Internet, um nach Updates zu suchen, und das können Sie abschalten. Ihre Profile bleiben auf Ihrem Computer, und der Scanner betrachtet nur Ihr lokales Netzwerk. Lesen Sie die vollständige <a href="{p}">Datenschutzerklärung</a>.',
+        priv='LAN Switcher verbindet sich nur mit dem Internet, um nach Updates zu suchen, und das können Sie abschalten. Ihre Profile bleiben auf Ihrem Computer, und der Scanner betrachtet nur Ihr lokales Netzwerk. Lesen Sie die vollständige <a href="{p}">Datenschutzerklärung</a>.',
         contact_h="Kontakt",
         contact='Fragen oder Probleme? Schreiben Sie an <a href="mailto:{m}">{m}</a>.',
         priv_link="Datenschutzerklärung",
         lang_label="Sprache",
         p_title="Datenschutzerklärung",
         p_updated="Zuletzt aktualisiert: 5. Dezember 2026",
-        p_intro="Diese Datenschutzerklärung gilt für die Desktop-App <b>LAN Manager</b> (Windows, Mac, Linux), herausgegeben von Jelle Coremans (Handelsname Fixwell), Aannemersstraat 166, 9040 Gent, Belgien (Unternehmens-/USt-Nr.: BE0636677514). Kurz gesagt: <b>LAN Manager sendet uns nichts. Die App verbindet sich nur mit dem Internet, um nach Updates zu suchen, und das können Sie abschalten.</b>",
+        p_intro="Diese Datenschutzerklärung gilt für die Desktop-App <b>LAN Switcher</b> (Windows, Mac, Linux), herausgegeben von Jelle Coremans (Handelsname Fixwell), Aannemersstraat 166, 9040 Gent, Belgien (Unternehmens-/USt-Nr.: BE0636677514). Kurz gesagt: <b>LAN Switcher sendet uns nichts. Die App verbindet sich nur mit dem Internet, um nach Updates zu suchen, und das können Sie abschalten.</b>",
         p_data_h="Welche Daten verwendet die App?",
         p_data=[
             "<b>Ihre Profile und Einstellungen</b> (Namen, IP-Adressen, DNS-Server, Bedingungen für die automatische Wahl) werden nur auf Ihrem eigenen Computer gespeichert.",
@@ -294,11 +294,11 @@ TEXT = {
         settings="Einstellungen", autoupd="Automatisch nach Updates suchen",
     ),
     "es": dict(
-        title="LAN Manager – cambia de perfil de red con un clic",
-        desc="LAN Manager cambia la configuración de red con un clic (IP fija o DHCP, DNS), elige automáticamente el perfil correcto y escanea tu red. Para Windows, Mac y Linux.",
+        title="LAN Switcher – cambia de perfil de red con un clic",
+        desc="LAN Switcher cambia la configuración de red con un clic (IP fija o DHCP, DNS), elige automáticamente el perfil correcto y escanea tu red. Para Windows, Mac y Linux.",
         tagline="Cambia de perfil de red con un clic.",
-        intro="DHCP en casa, una dirección IP fija en la oficina, una subred aparte en casa de un cliente para configurar una impresora o un router: LAN Manager guarda cada situación como perfil, y cambias con un clic, o dejas que la app elija.",
-        alt="La pantalla de perfiles de LAN Manager",
+        intro="DHCP en casa, una dirección IP fija en la oficina, una subred aparte en casa de un cliente para configurar una impresora o un router: LAN Switcher guarda cada situación como perfil, y cambias con un clic, o dejas que la app elija.",
+        alt="La pantalla de perfiles de LAN Switcher",
         cards=[
             ("profiles", "Perfiles", [
                 "Un perfil cambia varios adaptadores de red a la vez: por adaptador, automático (DHCP) o una dirección IP fija, máscara y puerta de enlace",
@@ -328,17 +328,17 @@ TEXT = {
             ]),
         ],
         dl_h="Descargar",
-        dl=["(LAN-Manager.exe, Windows 10 o posterior)", "(zip con la app, chip de Apple)", "(tar.gz)"],
-        dl_more='Todas las versiones, las novedades y las sumas de comprobación están en <a href="{dl}">GitHub</a>. Después, LAN Manager se mantiene al día solo: la app avisa de una nueva versión y la instala con un clic.',
+        dl=["(LAN-Switcher.exe, Windows 10 o posterior)", "(zip con la app, chip de Apple)", "(tar.gz)"],
+        dl_more='Todas las versiones, las novedades y las sumas de comprobación están en <a href="{dl}">GitHub</a>. Después, LAN Switcher se mantiene al día solo: la app avisa de una nueva versión y la instala con un clic.',
         priv_h="Privacidad",
-        priv='LAN Manager solo se conecta a internet para buscar actualizaciones, y puedes desactivarlo. Tus perfiles se quedan en tu ordenador y el escáner solo mira tu red local. Lee la <a href="{p}">política de privacidad</a> completa.',
+        priv='LAN Switcher solo se conecta a internet para buscar actualizaciones, y puedes desactivarlo. Tus perfiles se quedan en tu ordenador y el escáner solo mira tu red local. Lee la <a href="{p}">política de privacidad</a> completa.',
         contact_h="Contacto",
         contact='¿Preguntas o problemas? Escribe a <a href="mailto:{m}">{m}</a>.',
         priv_link="Política de privacidad",
         lang_label="Idioma",
         p_title="Política de privacidad",
         p_updated="Última actualización: 5 de diciembre de 2026",
-        p_intro="Esta política de privacidad se aplica a la app de escritorio <b>LAN Manager</b> (Windows, Mac, Linux), publicada por Jelle Coremans (nombre comercial Fixwell), Aannemersstraat 166, 9040 Gante, Bélgica (n.º de empresa/IVA: BE0636677514). En resumen: <b>LAN Manager no nos envía nada. La app solo se conecta a internet para buscar actualizaciones, y puedes desactivarlo.</b>",
+        p_intro="Esta política de privacidad se aplica a la app de escritorio <b>LAN Switcher</b> (Windows, Mac, Linux), publicada por Jelle Coremans (nombre comercial Fixwell), Aannemersstraat 166, 9040 Gante, Bélgica (n.º de empresa/IVA: BE0636677514). En resumen: <b>LAN Switcher no nos envía nada. La app solo se conecta a internet para buscar actualizaciones, y puedes desactivarlo.</b>",
         p_data_h="¿Qué datos usa la app?",
         p_data=[
             "<b>Tus perfiles y ajustes</b> (nombres, direcciones IP, servidores DNS, condiciones para elegir automáticamente) se guardan solo en tu propio ordenador.",
@@ -396,7 +396,7 @@ def index(lang: str) -> str:
     out = head(lang, t["title"], t["desc"], pre, "")
     if lang == "en":
         out = out.replace("</title>", "</title>\n" + REDIRECT, 1)
-    out += (f'<header><img class="logo" src="{pre}icon.svg" alt=""><h1>LAN Manager</h1>{langbar(lang, pre, "")}'
+    out += (f'<header><img class="logo" src="{pre}icon.svg" alt=""><h1>LAN Switcher</h1>{langbar(lang, pre, "")}'
             f'</header>\n<p class="tagline">{t["tagline"]}</p>\n<p>{t["intro"]}</p>\n<div class="os">'
             f'<span>{ico("win")}Windows</span><span>{ico("mac")}Mac</span><span>{ico("linux")}Linux</span></div>\n\n'
             f'<picture><source srcset="{pre}img/profiles-{lang}-dark.png" media="(prefers-color-scheme: dark)">'
@@ -406,7 +406,7 @@ def index(lang: str) -> str:
         out += f'\n<div class="card">\n<h2>{ico(icon)}{h}</h2>\n<ul>\n'
         out += "".join(f"<li>{i}</li>\n" for i in items)
         out += "</ul>\n</div>\n"
-    files = ["LAN-Manager.exe", "LAN-Manager-mac.zip", "LAN-Manager-linux.tar.gz"]
+    files = ["LAN-Switcher.exe", "LAN-Switcher-mac.zip", "LAN-Switcher-linux.tar.gz"]
     out += f'\n<h2>{t["dl_h"]}</h2>\n<ul>\n'
     for name, f, d in zip(("Windows", "Mac", "Linux"), files, t["dl"]):
         out += f'<li><a href="{DL}/download/{f}">{name}</a> {d}</li>\n'
@@ -421,10 +421,10 @@ def index(lang: str) -> str:
 def privacy(lang: str) -> str:
     t = TEXT[lang]
     pre = "" if lang == "en" else "../"
-    out = head(lang, f'{t["p_title"]} – LAN Manager', "", pre, "privacy.html")
+    out = head(lang, f'{t["p_title"]} – LAN Switcher', "", pre, "privacy.html")
     if lang == "en":
         out = out.replace("</title>", "</title>\n" + REDIRECT, 1)
-    out += (f'<header class="sub"><a href="./">← LAN Manager</a>{langbar(lang, pre, "privacy.html")}</header>\n'
+    out += (f'<header class="sub"><a href="./">← LAN Switcher</a>{langbar(lang, pre, "privacy.html")}</header>\n'
             f'<h1>{t["p_title"]}</h1>\n<p class="muted">{t["p_updated"]}</p>\n\n<p>{t["p_intro"]}</p>\n\n'
             f'<h2>{t["p_data_h"]}</h2>\n<ul>\n')
     out += "".join(f'<li>{i.format(settings=t["settings"], autoupd=t["autoupd"])}</li>\n' for i in t["p_data"])
