@@ -20,3 +20,11 @@ a{color:var(--accent);text-underline-offset:3px}
 .shot{width:100%;border-radius:12px;border:1px solid var(--line);margin:10px 0}
 code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:15px}
 footer{margin-top:50px;font-size:14px;color:var(--muted)}
+.langs{margin-left:auto;display:flex;align-items:center;gap:2px;font-size:14px}
+.langs .ico{width:16px;height:16px;color:var(--muted);margin-right:4px}
+.langs a{color:var(--muted);text-decoration:none;padding:2px 6px;border-radius:6px;font-weight:600}
+.langs a:hover{color:var(--fg);background:var(--card)}
+.langs a[aria-current]{color:var(--accent);background:var(--card);border:1px solid var(--line)}
+header.sub{margin-bottom:20px}
+picture{display:block}
+@media (max-width:520px){header{flex-wrap:wrap}.langs{margin-left:0;width:100%}}
