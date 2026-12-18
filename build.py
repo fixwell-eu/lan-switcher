@@ -432,8 +432,10 @@ def index(lang: str) -> str:
     out += (f'\n<h2>{t["priv_h"]}</h2>\n'
             f'<p>{t["priv"].format(p="privacy.html")}</p>\n\n<h2>{t["contact_h"]}</h2>\n'
             f'<p>{t["contact"].format(m=MAIL)}</p>\n\n'
+            # Banner "Meer van Fixwell" met de andere apps: gedeeld script, bron FIXWELL/website/site/more.js
+            '<div data-fixwell-more="lan"><a href="https://fixwell.eu/">Fixwell</a></div>\n'
             f'<footer>© 2026 Fixwell · <a href="privacy.html">{t["priv_link"]}</a></footer>\n'
-            f'</main>{REMEMBER}</body></html>\n')
+            f'</main>{REMEMBER}<script src="https://fixwell.eu/more.js" defer></script></body></html>\n')
     return out
 
 
