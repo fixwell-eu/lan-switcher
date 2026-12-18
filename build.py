@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parent
 LANGS = ["en", "nl", "fr", "de", "es"]
 NAMES = {"en": "English", "nl": "Nederlands", "fr": "Français", "de": "Deutsch", "es": "Español"}
 DL = "https://github.com/fixwell-eu/lan-switcher/releases/latest"
-MAIL = "fixwell.eu@gmail.com"
-SITE = "https://fixwell-eu.github.io/lan-switcher/"
+MAIL = "support@fixwell.eu"
+SITE = "https://fixwell.eu/lan-switcher/"
 
 ICO = {
     "win": '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>',
