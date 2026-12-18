@@ -28,3 +28,5 @@ footer{margin-top:50px;font-size:14px;color:var(--muted)}
 header.sub{margin-bottom:20px}
 picture{display:block}
 @media (max-width:520px){header{flex-wrap:wrap}.langs{margin-left:0;width:100%}}
+:root{--stamp:#dc2626}@media(prefers-color-scheme:dark){:root{--stamp:#f87171}}
+.stamp{display:inline-block;transform:rotate(-5deg);border:3px solid var(--stamp);color:var(--stamp);border-radius:8px;padding:3px 12px;font-weight:800;font-size:14px;letter-spacing:.09em;text-transform:uppercase;line-height:1.4;white-space:nowrap;opacity:.92}

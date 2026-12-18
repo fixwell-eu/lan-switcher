@@ -16,6 +16,8 @@ NAMES = {"en": "English", "nl": "Nederlands", "fr": "Français", "de": "Deutsch"
 DL = "https://github.com/fixwell-eu/lan-switcher/releases/latest"
 MAIL = "support@fixwell.eu"
 SITE = "https://fixwell.eu/lan-switcher/"
+# False = stempel "binnenkort" in plaats van de downloads (tot de Pro-versie echt betalend is)
+DOWNLOADS = False
 
 ICO = {
     "win": '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>',
@@ -70,6 +72,8 @@ TEXT = {
                 "Name, manufacturer, type and open ports per device; search and save as CSV",
             ]),
         ],
+        soon="Coming soon",
+        soon_txt="LAN Switcher is still in development. Downloads and the Pro version will be available here soon.",
         dl_h="Download",
         dl=["(LAN-Switcher.exe, Windows 10 or newer)", "(dmg: drag the app to Applications, Apple silicon)", "(tar.gz)"],
         dl_more='All versions, what\'s new and the checksums are on <a href="{dl}">GitHub</a>. After that, LAN Switcher keeps itself up to date: the app reports a new version and installs it in one click.',
@@ -135,6 +139,8 @@ TEXT = {
                 "Naam, fabrikant, type en open poorten per toestel; zoeken en bewaren als CSV",
             ]),
         ],
+        soon="Binnenkort",
+        soon_txt="LAN Switcher is nog in ontwikkeling. Downloads en de Pro-versie komen hier binnenkort.",
         dl_h="Downloaden",
         dl=["(LAN-Switcher.exe, Windows 10 of nieuwer)", "(dmg: sleep de app naar Programma's, Apple-chip)", "(tar.gz)"],
         dl_more='Alle versies, wat er nieuw is en de controlesommen staan op <a href="{dl}">GitHub</a>. Daarna houdt LAN Switcher zichzelf bij: de app meldt een nieuwe versie en installeert ze met één klik.',
@@ -199,6 +205,8 @@ TEXT = {
                 "Nom, fabricant, type et ports ouverts par appareil ; recherche et export CSV",
             ]),
         ],
+        soon="Bientôt disponible",
+        soon_txt="LAN Switcher est encore en développement. Les téléchargements et la version Pro arriveront bientôt ici.",
         dl_h="Télécharger",
         dl=["(LAN-Switcher.exe, Windows 10 ou plus récent)", "(dmg : glissez l'app dans Applications, puce Apple)", "(tar.gz)"],
         dl_more='Toutes les versions, les nouveautés et les sommes de contrôle sont sur <a href="{dl}">GitHub</a>. Ensuite, LAN Switcher se met à jour tout seul : l\'app signale une nouvelle version et l\'installe en un clic.',
@@ -263,6 +271,8 @@ TEXT = {
                 "Name, Hersteller, Typ und offene Ports pro Gerät; suchen und als CSV speichern",
             ]),
         ],
+        soon="Demnächst",
+        soon_txt="LAN Switcher ist noch in Entwicklung. Downloads und die Pro-Version gibt es hier bald.",
         dl_h="Herunterladen",
         dl=["(LAN-Switcher.exe, Windows 10 oder neuer)", "(DMG: App in den Ordner „Programme“ ziehen, Apple-Chip)", "(tar.gz)"],
         dl_more='Alle Versionen, die Neuerungen und die Prüfsummen finden Sie auf <a href="{dl}">GitHub</a>. Danach hält sich LAN Switcher selbst aktuell: Die App meldet eine neue Version und installiert sie mit einem Klick.',
@@ -327,6 +337,8 @@ TEXT = {
                 "Nombre, fabricante, tipo y puertos abiertos por dispositivo; busca y guarda como CSV",
             ]),
         ],
+        soon="Próximamente",
+        soon_txt="LAN Switcher todavía está en desarrollo. Las descargas y la versión Pro llegarán pronto aquí.",
         dl_h="Descargar",
         dl=["(LAN-Switcher.exe, Windows 10 o posterior)", "(dmg: arrastra la app a Aplicaciones, chip de Apple)", "(tar.gz)"],
         dl_more='Todas las versiones, las novedades y las sumas de comprobación están en <a href="{dl}">GitHub</a>. Después, LAN Switcher se mantiene al día solo: la app avisa de una nueva versión y la instala con un clic.',
@@ -397,7 +409,9 @@ def index(lang: str) -> str:
     if lang == "en":
         out = out.replace("</title>", "</title>\n" + REDIRECT, 1)
     out += (f'<header><img class="logo" src="{pre}icon.svg" alt=""><h1>LAN Switcher</h1>{langbar(lang, pre, "")}'
-            f'</header>\n<p class="tagline">{t["tagline"]}</p>\n<p>{t["intro"]}</p>\n<div class="os">'
+            f'</header>\n<p class="tagline">{t["tagline"]}</p>\n'
+            + ("" if DOWNLOADS else f'<p><span class="stamp">{t["soon"]}</span></p>\n')
+            + f'<p>{t["intro"]}</p>\n<div class="os">'
             f'<span>{ico("win")}Windows</span><span>{ico("mac")}Mac</span><span>{ico("linux")}Linux</span></div>\n\n'
             f'<picture><source srcset="{pre}img/profiles-{lang}-dark.png" media="(prefers-color-scheme: dark)">'
             f'<img class="shot" src="{pre}img/profiles-{lang}-light.png" alt="{t["alt"]}" width="1060" height="660">'
@@ -407,10 +421,15 @@ def index(lang: str) -> str:
         out += "".join(f"<li>{i}</li>\n" for i in items)
         out += "</ul>\n</div>\n"
     files = ["LAN-Switcher.exe", "LAN-Switcher-mac.dmg", "LAN-Switcher-linux.tar.gz"]
-    out += f'\n<h2>{t["dl_h"]}</h2>\n<ul>\n'
-    for name, f, d in zip(("Windows", "Mac", "Linux"), files, t["dl"]):
-        out += f'<li><a href="{DL}/download/{f}">{name}</a> {d}</li>\n'
-    out += (f'</ul>\n<p>{t["dl_more"].format(dl=DL)}</p>\n\n<h2>{t["priv_h"]}</h2>\n'
+    out += f'\n<h2>{t["dl_h"]}</h2>\n'
+    if DOWNLOADS:
+        out += "<ul>\n"
+        for name, f, d in zip(("Windows", "Mac", "Linux"), files, t["dl"]):
+            out += f'<li><a href="{DL}/download/{f}">{name}</a> {d}</li>\n'
+        out += f'</ul>\n<p>{t["dl_more"].format(dl=DL)}</p>\n'
+    else:
+        out += f'<p><span class="stamp">{t["soon"]}</span></p>\n<p>{t["soon_txt"]}</p>\n'
+    out += (f'\n<h2>{t["priv_h"]}</h2>\n'
             f'<p>{t["priv"].format(p="privacy.html")}</p>\n\n<h2>{t["contact_h"]}</h2>\n'
             f'<p>{t["contact"].format(m=MAIL)}</p>\n\n'
             f'<footer>© 2026 Fixwell · <a href="privacy.html">{t["priv_link"]}</a></footer>\n'
