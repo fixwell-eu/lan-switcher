@@ -16,8 +16,8 @@ NAMES = {"en": "English", "nl": "Nederlands", "fr": "Français", "de": "Deutsch"
 DL = "https://github.com/fixwell-eu/lan-switcher/releases/latest"
 MAIL = "support@fixwell.eu"
 SITE = "https://fixwell.eu/lan-switcher/"
-# False = stempel "binnenkort" in plaats van de downloads (tot de Pro-versie echt betalend is)
-DOWNLOADS = False
+# False = stempel "binnenkort" in plaats van de downloads. Sinds 2026-12-25 online.
+DOWNLOADS = True
 
 ICO = {
     "win": '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>',
